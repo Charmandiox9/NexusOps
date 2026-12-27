@@ -63,9 +63,9 @@ En [las pruebas de H1](../MVP.md#validación-de-bollard), Bollard negoció API 1
 
 ### A-007 Bruno y HTTP
 
-**Propuesta:** leer colecciones en solo lectura. Elegir formato después de inventariar Code-Nexus. REST y GraphQL con lista explícita de capacidades. Scripts y autenticación no soportados bloquean envío si cambian el resultado.
+**Propuesta:** leer colecciones en solo lectura. Inventariar Code-Nexus antes de elegir el orden de parser. Preferir OpenCollection YAML y mantener lectura de Bru por compatibilidad. REST y GraphQL HTTP con capabilities explícitas. Scripts y tests bloquean ejecución. Auth queda pendiente de política de Secrets.
 
-**Pendiente:** formato usado, precedencia de variables, auth, TLS, redirects y comportamiento GraphQL.
+**Pendiente:** colección representativa, precedencia verificada, política de destinos, auth, TLS, redirects y comportamiento GraphQL.
 
 ### A-008 Workflows
 

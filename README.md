@@ -19,7 +19,7 @@ The repository is an early CLI MVP. It does not yet include a desktop UI, daemon
 | Tauri desktop UI | Planned |
 | API Studio, workflows, Agent Studio, Secrets Vault and Infrastructure | Planned |
 
-Read the [work plan](docs/plan.md), [MVP record](docs/MVP.md), [H1 benchmark](docs/benchmark-h1.md), and [H2.5 benchmark](docs/benchmark-h25.md) for scope, evidence, limitations and open decisions.
+Read the [work plan](docs/plan.md), [MVP record](docs/MVP.md), [H3 API Studio proposal](docs/architecture/api-studio-h3.md), [H1 benchmark](docs/benchmark-h1.md), and [H2.5 benchmark](docs/benchmark-h25.md) for scope, evidence, limitations and open decisions.
 
 Contributors and coding agents should read [AGENTS.md](AGENTS.md) and the [Git workflow policy](docs/git-workflow.md) before changing the repository.
 

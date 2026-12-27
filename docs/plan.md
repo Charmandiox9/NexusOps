@@ -171,11 +171,15 @@ El orden y alcance posteriores a H2 siguen sujetos a validación con el uso diar
 
 ### H3 — API Studio local
 
-- Inventariar colecciones Bruno usadas por Code-Nexus antes de fijar formato o precedencias.
-- Empezar con lectura de colecciones y ejecución de solicitudes REST/GraphQL con capacidades explícitas.
-- Definir variables, autenticación, TLS, redirects y límites de respuesta antes de habilitar envío. Scripts o funciones no compatibles deben bloquear la ejecución si alteran el resultado.
-- Mantener secretos fuera de colecciones compartidas, logs y exportaciones; revisar permisos para solicitudes de red y destinos.
-- Cierre propuesto: recorridos reproducibles frente a Bruno o cliente de referencia, errores visibles y matriz de capacidades documentada.
+- El diseño y sus límites están en [API Studio H3](architecture/api-studio-h3.md).
+- H3.0 inventaría una colección representativa de Code-Nexus sin valores.
+- H3.1 lee OpenCollection YAML y Bru en modo lectura.
+- H3.2 verifica scopes y precedencia de variables.
+- H3.3 ejecuta un subconjunto REST y GraphQL sobre HTTP con timeout, límites, cancelación y destino visible.
+- H3.4 compara capacidades con Bruno y documenta requests bloqueadas.
+- Scripts, tests, OAuth y credenciales persistentes quedan fuera hasta decidir permisos y Secrets.
+- El primer cambio de código depende del inventario local H3.0.
+- Cierre propuesto: requests REST y GraphQL reproducibles en ambos sistemas, precedencia verificada con Bruno, scripts bloqueados, controles de red cubiertos y sin escrituras o fugas desde colecciones.
 
 ### H4 — Workflows y Agent Studio
 
