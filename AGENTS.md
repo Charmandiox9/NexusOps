@@ -37,4 +37,15 @@ Usa subagentes cuando el usuario solicite delegación o cuando instrucciones apl
 
 ## Git
 
-Sigue la política de ramas, commits, PRs y releases de docs/git-workflow.md. No hagas push, publiques un release ni alteres ajustes remotos sin autorización explícita.
+Aplica estas reglas directamente y consulta docs/git-workflow.md para el procedimiento completo:
+
+- Trabaja en una rama corta desde main. Usa feat/, fix/, docs/, test/, chore/ o perf/ seguido de una descripción en minúsculas.
+- No integres directamente a main ni reescribas historia compartida.
+- Usa Conventional Commits con asunto imperativo, breve y sin punto final. Separa cambios independientes en commits distintos.
+- Antes de terminar, revisa git diff --check, git status y los checks que correspondan al cambio.
+- Los PRs usan título Conventional Commit y squash merge. Incluye propósito, pruebas con resultados, plataformas y motores cubiertos, riesgos y limitaciones.
+- No añadas secretos, IDs reales, contenido de logs, artefactos target, cachés Python ni resultados privados de benchmarks.
+- Conserva y revisa Cargo.lock cuando cambien dependencias.
+- Los tags de release son anotados, prefijados con v y apuntan a main integrado. Nunca muevas ni reutilices tags publicados.
+- Un release estable espera a que se elijan licencia y distribución y a que pasen las validaciones requeridas por plataforma.
+- No hagas push, publiques tags o releases ni alteres ajustes remotos de GitHub sin autorización explícita.
