@@ -21,6 +21,8 @@ The repository is an early CLI MVP. It does not yet include a desktop UI, daemon
 
 Read the [work plan](docs/plan.md), [MVP record](docs/MVP.md), [H1 benchmark](docs/benchmark-h1.md), and [H2.5 benchmark](docs/benchmark-h25.md) for scope, evidence, limitations and open decisions.
 
+Contributors and coding agents should read [AGENTS.md](AGENTS.md) and the [Git workflow policy](docs/git-workflow.md) before changing the repository.
+
 ## Prerequisites
 
 - Rust toolchain compatible with edition 2024
