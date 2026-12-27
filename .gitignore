@@ -2,3 +2,5 @@
 /tools/container-api-probe/target/
 /.nexusops/local.toml
 /target/
+__pycache__/
+*.py[cod]
